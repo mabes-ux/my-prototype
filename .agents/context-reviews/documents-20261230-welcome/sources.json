@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "intake": {
+    "design-system-docs": {
+      "status": "answered",
+      "answer": "User answered in the Replica Welcome setup form: /Users/mabelxian/Documents/CC documents/DESIGN.md"
+    },
+    "design-system-package": {
+      "status": "skipped",
+      "answer": "User left this empty in the Replica Welcome setup form, choosing to skip it."
+    },
+    "design-system-repository": {
+      "status": "skipped",
+      "answer": "User left this empty in the Replica Welcome setup form, choosing to skip it."
+    },
+    "tokens": {
+      "status": "skipped",
+      "answer": "User left this empty in the Replica Welcome setup form, choosing to skip it."
+    },
+    "mcp": {
+      "status": "skipped",
+      "answer": "User left this empty in the Replica Welcome setup form, choosing to skip it."
+    },
+    "product": {
+      "status": "skipped",
+      "answer": "User left this empty in the Replica Welcome setup form, choosing to skip it."
+    }
+  },
+  "sources": []
+}

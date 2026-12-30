@@ -21,13 +21,15 @@ describe("createAppRouter()", () => {
     render(<RouterProvider router={router} />)
 
     await router.navigate({ to: "/" })
-    expect(await screen.findByRole("heading", { name: "Replica Starter" })).toBeInTheDocument()
+    expect(await screen.findByRole("heading", { name: "Sign in" })).toBeInTheDocument()
+    expect(screen.getByRole("textbox", { name: "Email address" })).toHaveAttribute("type", "email")
+    expect(screen.getByRole("button", { name: "Continue" })).toBeInTheDocument()
 
     fireEvent.click(screen.getByRole("link", { name: "Go to the about page" }))
     expect(await screen.findByRole("heading", { name: "About" })).toBeInTheDocument()
 
     fireEvent.click(screen.getByRole("link", { name: "Back to start page" }))
-    expect(await screen.findByRole("heading", { name: "Replica Starter" })).toBeInTheDocument()
+    expect(await screen.findByRole("heading", { name: "Sign in" })).toBeInTheDocument()
   })
 
   it("loads the scaffolded activity route from seed data", async () => {
@@ -46,7 +48,7 @@ describe("createAppRouter()", () => {
     const router = createAppRouter()
     render(<RouterProvider router={router} />)
 
-    expect(await screen.findByRole("heading", { name: "Replica Starter" })).toBeInTheDocument()
+    expect(await screen.findByRole("heading", { name: "Sign in" })).toBeInTheDocument()
     expect(
       screen.queryByRole("heading", { name: "This page isn't built in the prototype yet" }),
     ).not.toBeInTheDocument()
@@ -75,7 +77,7 @@ describe("createAppRouter()", () => {
       expect(screen.getAllByRole("link")).toHaveLength(1)
 
       fireEvent.click(screen.getByRole("link", { name: "Go to start" }))
-      expect(await screen.findByRole("heading", { name: "Replica Starter" })).toBeInTheDocument()
+      expect(await screen.findByRole("heading", { name: "Sign in" })).toBeInTheDocument()
     },
   )
 
