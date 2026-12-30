@@ -1,0 +1,6 @@
+node_modules
+dist
+**/*.md
+scaffold-templates/neutral/seed.json
+.replica
+package-lock.json
