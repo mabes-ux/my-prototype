@@ -19,6 +19,7 @@ const { replicaPreviewRegistration }: { replicaPreviewRegistration(): Plugin } =
 
 export default defineConfig({
   root,
+  base: process.env.GITHUB_PAGES ? "/my-prototype/" : "/",
   plugins: [replicaPreviewRegistration(), react()],
   resolve: { alias: viteAliases },
 })
